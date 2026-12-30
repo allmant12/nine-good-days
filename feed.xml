@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Nine Good Days</title>
+  <link>https://allmant12.github.io/nine-good-days/</link>
+  <atom:link href="https://allmant12.github.io/nine-good-days/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>The best week of your life starts with a glass of water. An ongoing audio drama.</description>
+  <language>en-us</language>
+  <itunes:author>Nine Good Days</itunes:author>
+  <itunes:image href="https://allmant12.github.io/nine-good-days/cover.jpg"/>
+  <itunes:category text="Fiction"><itunes:category text="Science Fiction"/></itunes:category>
+  <itunes:type>serial</itunes:type>
+  <itunes:explicit>true</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <item>
+    <title>Room</title>
+    <description>Twenty feet of logging chain, one padlock, and a long night.</description>
+    <guid isPermaLink="false">nine-good-days-03</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://allmant12.github.io/nine-good-days/episode-03.mp3" length="13205500" type="audio/mpeg"/>
+    <itunes:duration>825</itunes:duration>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+    <title>Fourteen Turns</title>
+    <description>Lay your left hand flat on the table, and watch it for one full minute.</description>
+    <guid isPermaLink="false">nine-good-days-02</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+    <enclosure url="https://allmant12.github.io/nine-good-days/episode-02.mp3" length="14469000" type="audio/mpeg"/>
+    <itunes:duration>904</itunes:duration>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+    <title>Soft Water</title>
+    <description>Does it still hurt? Good. Stay with me, then.</description>
+    <guid isPermaLink="false">nine-good-days-01</guid>
+    <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+    <enclosure url="https://allmant12.github.io/nine-good-days/episode-01.mp3" length="15006910" type="audio/mpeg"/>
+    <itunes:duration>938</itunes:duration>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>true</itunes:explicit>
+  </item>
+</channel>
+</rss>
