@@ -13,6 +13,18 @@
   <itunes:explicit>true</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Pennies</title>
+    <description>Go and look in your couch cushions. You want the old ones.</description>
+    <guid isPermaLink="false">nine-good-days-06</guid>
+    <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+    <enclosure url="https://allmant12.github.io/nine-good-days/episode-06.mp3?v=cea5f35d" length="11779426" type="audio/mpeg"/>
+    <itunes:duration>736</itunes:duration>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
     <title>What Ellie Drew</title>
     <description>Tom Haas needs somebody to come and look at a drawing.</description>
     <guid isPermaLink="false">nine-good-days-05</guid>
