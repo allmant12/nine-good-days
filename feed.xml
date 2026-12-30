@@ -13,6 +13,18 @@
   <itunes:explicit>true</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>What Ellie Drew</title>
+    <description>Tom Haas needs somebody to come and look at a drawing.</description>
+    <guid isPermaLink="false">nine-good-days-05</guid>
+    <pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+    <enclosure url="https://allmant12.github.io/nine-good-days/episode-05.mp3?v=59ad3314" length="12357889" type="audio/mpeg"/>
+    <itunes:duration>772</itunes:duration>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
     <title>Good Neighbors</title>
     <description>A mile of headlights, two orange cones, and an invitation to supper.</description>
     <guid isPermaLink="false">nine-good-days-04</guid>
