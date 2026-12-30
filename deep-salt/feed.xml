@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Deep Salt</title>
+  <link>https://allmant12.github.io/nine-good-days/deep-salt/</link>
+  <atom:link href="https://allmant12.github.io/nine-good-days/deep-salt/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Something has been asleep under Detroit for a very long time. An ongoing audio drama, performed by computer-generated voices.</description>
+  <language>en-us</language>
+  <itunes:author>Deep Salt</itunes:author>
+  <itunes:image href="https://allmant12.github.io/nine-good-days/deep-salt/cover.jpg"/>
+  <itunes:category text="Fiction"><itunes:category text="Science Fiction"/></itunes:category>
+  <itunes:type>serial</itunes:type>
+  <itunes:explicit>true</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <item>
+    <title>Road Salt</title>
+    <description>A blizzard is coming, and the city needs salt.</description>
+    <guid isPermaLink="false">deep-salt-02</guid>
+    <pubDate>Wed, 30 Dec 2026 14:00:00 +0000</pubDate>
+    <enclosure url="https://allmant12.github.io/nine-good-days/deep-salt/episode-02.mp3?v=14e0ddff" length="27350841" type="audio/mpeg"/>
+    <itunes:duration>1701</itunes:duration>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+    <title>Low Tide</title>
+    <description>Twelve hundred feet under Detroit, a drill breaks through into somewhere warm.</description>
+    <guid isPermaLink="false">deep-salt-01</guid>
+    <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+    <enclosure url="https://allmant12.github.io/nine-good-days/deep-salt/episode-01.mp3?v=9c9e7866" length="27558984" type="audio/mpeg"/>
+    <itunes:duration>1714</itunes:duration>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>true</itunes:explicit>
+  </item>
+</channel>
+</rss>
