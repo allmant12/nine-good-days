@@ -1,1 +1,54 @@
-<!doctype html><meta name="robots" content="noindex"><title>Nine Good Days</title><p>Nine Good Days</p>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Nine Good Days</title>
+<meta name="description" content="The best week of your life starts with a glass of water.">
+<meta property="og:title" content="Nine Good Days">
+<meta property="og:description" content="The best week of your life starts with a glass of water.">
+<meta property="og:image" content="https://allmant12.github.io/nine-good-days/cover.jpg">
+<link rel="icon" href="cover.jpg"><link rel="apple-touch-icon" href="cover.jpg">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#08141c linear-gradient(#08141c,#0e3644) no-repeat;min-height:100vh;color:#ece8dc;font:17px/1.5 Georgia,serif}
+main{max-width:620px;margin:0 auto;padding:28px 20px 60px}
+.cover{display:block;width:min(100%,340px);margin:0 auto 22px;border-radius:14px}
+h1{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.tag{text-align:center;font-size:20px;margin:0 0 22px}
+.btn{display:block;text-align:center;background:#d64834;color:#fff;text-decoration:none;font:600 17px/1.2 system-ui,sans-serif;padding:16px;border-radius:12px}
+.hint{font:14px/1.5 system-ui,sans-serif;color:#a9bcc2;text-align:center;margin:10px 0 34px;overflow-wrap:anywhere}
+.hint a{color:inherit}
+article{border-top:1px solid #2c4a56;padding:22px 0}
+h2{font-size:22px;margin:0}
+.n{font:14px system-ui,sans-serif;color:#a9bcc2;margin:0 0 2px}
+article p.t{margin:6px 0 14px;font-style:italic}
+audio{width:100%;display:block}
+</style></head><body><main>
+<img class="cover" src="cover.jpg" width="1500" height="1500" style="height:auto" alt="Nine Good Days cover: rings spreading across dark water">
+<h1>Nine Good Days</h1>
+<p class="tag">The best week of your life starts with a glass of water.</p>
+<a class="btn" href="podcast://allmant12.github.io/nine-good-days/feed.xml">Open in Apple Podcasts</a>
+<p class="hint">If the button doesn't open the show, choose Follow a Show by URL in Podcasts and paste <a href="feed.xml">https://allmant12.github.io/nine-good-days/feed.xml</a></p>
+<article><p class="n">Episode 3 · 14 min</p><h2>Room</h2>
+<p class="t">Twenty feet of logging chain, one padlock, and a long night.</p>
+<audio controls preload="metadata" src="episode-03.mp3?v=52d4b8ad" data-n="3" data-title="Room"></audio></article>
+<article><p class="n">Episode 2 · 15 min</p><h2>Fourteen Turns</h2>
+<p class="t">Lay your left hand flat on the table, and watch it for one full minute.</p>
+<audio controls preload="metadata" src="episode-02.mp3?v=0afe3e68" data-n="2" data-title="Fourteen Turns"></audio></article>
+<article><p class="n">Episode 1 · 16 min</p><h2>Soft Water</h2>
+<p class="t">Does it still hurt? Good. Stay with me, then.</p>
+<audio controls preload="metadata" src="episode-01.mp3?v=89904ebb" data-n="1" data-title="Soft Water"></audio></article>
+
+</main><script>
+document.querySelectorAll("audio").forEach(function(a){
+  var k="ngd-"+a.dataset.n,last=0;
+  function save(){try{localStorage.setItem(k,a.ended?0:a.currentTime)}catch(e){}}
+  a.addEventListener("loadedmetadata",function(){var t=0;try{t=+localStorage.getItem(k)||0}catch(e){}
+    if(t>5&&t<a.duration-5)a.currentTime=t});
+  a.addEventListener("timeupdate",function(){if(Math.abs(a.currentTime-last)>4&&!a.paused){last=a.currentTime;save()}});
+  a.addEventListener("pause",save);a.addEventListener("ended",save);
+  a.addEventListener("play",function(){document.querySelectorAll("audio").forEach(function(b){if(b!==a)b.pause()});
+    if("mediaSession" in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:a.dataset.title,artist:"Nine Good Days",artwork:[{src:"cover.jpg",sizes:"1500x1500",type:"image/jpeg"}]})});
+});
+</script></body></html>
