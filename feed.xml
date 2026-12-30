@@ -13,6 +13,18 @@
   <itunes:explicit>true</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Two Eggs</title>
+    <description>Nothing jumps out at you in this one. You can leave the lights off.</description>
+    <guid isPermaLink="false">nine-good-days-07</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <enclosure url="https://allmant12.github.io/nine-good-days/episode-07.mp3?v=c47b50f3" length="12094568" type="audio/mpeg"/>
+    <itunes:duration>756</itunes:duration>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
     <title>Pennies</title>
     <description>Go and look in your couch cushions. You want the old ones.</description>
     <guid isPermaLink="false">nine-good-days-06</guid>
