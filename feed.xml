@@ -13,6 +13,18 @@
   <itunes:explicit>true</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Down</title>
+    <description>Denny asked for this one to be skipped.</description>
+    <guid isPermaLink="false">nine-good-days-11</guid>
+    <pubDate>Thu, 31 Dec 2026 05:05:00 +0000</pubDate>
+    <enclosure url="https://allmant12.github.io/nine-good-days/episode-11.mp3?v=a499f724" length="11893110" type="audio/mpeg"/>
+    <itunes:duration>743</itunes:duration>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
     <title>Slow</title>
     <description>This one's about one.</description>
     <guid isPermaLink="false">nine-good-days-10</guid>
