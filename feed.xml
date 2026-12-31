@@ -13,6 +13,18 @@
   <itunes:explicit>true</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Slow</title>
+    <description>This one's about one.</description>
+    <guid isPermaLink="false">nine-good-days-10</guid>
+    <pubDate>Thu, 31 Dec 2026 04:00:00 +0000</pubDate>
+    <enclosure url="https://allmant12.github.io/nine-good-days/episode-10.mp3?v=1626908c" length="10486259" type="audio/mpeg"/>
+    <itunes:duration>655</itunes:duration>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
     <title>The Dry</title>
     <description>Put your left hand flat on the table.</description>
     <guid isPermaLink="false">nine-good-days-09</guid>
