@@ -13,6 +13,18 @@
   <itunes:explicit>true</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Day Nine</title>
+    <description>Every light in town comes on at once.</description>
+    <guid isPermaLink="false">nine-good-days-08</guid>
+    <pubDate>Thu, 31 Dec 2026 03:00:00 +0000</pubDate>
+    <enclosure url="https://allmant12.github.io/nine-good-days/episode-08.mp3?v=2612606d" length="11657383" type="audio/mpeg"/>
+    <itunes:duration>728</itunes:duration>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
     <title>Two Eggs</title>
     <description>Nothing jumps out at you in this one. You can leave the lights off.</description>
     <guid isPermaLink="false">nine-good-days-07</guid>
