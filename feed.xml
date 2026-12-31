@@ -13,6 +13,18 @@
   <itunes:explicit>true</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Rainwater</title>
+    <description>If she brings you water before you've asked for it, go.</description>
+    <guid isPermaLink="false">nine-good-days-13</guid>
+    <pubDate>Thu, 31 Dec 2026 05:49:00 +0000</pubDate>
+    <enclosure url="https://allmant12.github.io/nine-good-days/episode-13.mp3?v=12840503" length="10708618" type="audio/mpeg"/>
+    <itunes:duration>669</itunes:duration>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>13</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
     <title>Get Well</title>
     <description>Why didn't they just blow it up?</description>
     <guid isPermaLink="false">nine-good-days-12</guid>
