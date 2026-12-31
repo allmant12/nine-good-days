@@ -13,6 +13,18 @@
   <itunes:explicit>true</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Eleven Across</title>
+    <description>The mine is empty, and somebody is ringing the bell.</description>
+    <guid isPermaLink="false">deep-salt-03</guid>
+    <pubDate>Thu, 31 Dec 2026 04:45:00 +0000</pubDate>
+    <enclosure url="https://allmant12.github.io/nine-good-days/deep-salt/episode-03.mp3?v=f10a82b9" length="24977516" type="audio/mpeg"/>
+    <itunes:duration>1774</itunes:duration>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
     <title>Road Salt</title>
     <description>A blizzard is coming, and the city needs salt.</description>
     <guid isPermaLink="false">deep-salt-02</guid>
